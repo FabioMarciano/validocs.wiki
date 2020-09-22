@@ -4,5 +4,5 @@ Welcome to the **validocs** wiki!
 
 The current list of documents and patterns implemented on this project are:
 
-- [CPF: Cadastro de Pessoas Físicas](https://github.com/FabioMarciano/validocs/wiki/CPF-(Cadastro-de-Pessoas-F%C3%ADsicas))
+- [CPF: Cadastro de Pessoas Físicas](https://github.com/FabioMarciano/validocs/wiki/CPF:-Cadastro-de-Pessoas-F%C3%ADsicas)
 - CNPJ (Cadastro Nacional de Pessoas Jurídicas)
