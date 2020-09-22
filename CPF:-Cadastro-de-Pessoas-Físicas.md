@@ -23,7 +23,9 @@ The eight first CPF numbers are random values, the ninth number is a value betwe
 - **8:** SP
 - **9:** PR, SC
 
-## Importing
+## Usage
+
+### Importing
 
 To import the **CPF** module you can:
 
@@ -45,4 +47,48 @@ Or:
 
 ```typescript
 const { CPF } = require('validocs');
+```
+___
+### Constants
+
+There are some **CPF** related defined constants:
+
+#### CPF_FISCAL_REGION_DATA
+
+It is a zero based and bi-dimensional array that stores all fiscal regions (0 to 9).
+
+```typescript
+CPF.CPF_FISCAL_REGION_DATA
+```
+
+#### CPF_UNMASKED_FISCAL_REGION_DIGIT_INDEX
+
+The fiscal region digit index **position** on an _unmasked_ **CPF**.
+
+```typescript
+CPF.CPF_UNMASKED_FISCAL_REGION_DIGIT_INDEX
+```
+
+#### CPF_FORMATED_FISCAL_REGION_DIGIT_INDEX
+
+The fiscal region digit index **position** on an _formated_ **CPF**.
+
+```typescript
+CPF.CPF_FORMATED_FISCAL_REGION_DIGIT_INDEX
+```
+
+#### CPF_UNMASKED_LENGTH
+
+The _unmasked_ **CPF** length.
+
+```typescript
+CPF.CPF_UNMASKED_LENGTH
+```
+
+#### CPF_FORMATED_LENGTH
+
+The _formated_ **CPF** length.
+
+```typescript
+CPF.CPF_FORMATED_LENGTH
 ```
