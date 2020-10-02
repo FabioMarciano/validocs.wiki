@@ -119,7 +119,7 @@ There are some functions that helps us on the **CPF** validation and creation:
 
 #### Format
 
-Returns an well-formed `Cpf` number (Cpf string like type). The value to be formatted is a Cpf string like type with 1 to 11 characters because the function have the ability to format it partially.
+Returns an well-formed `Cpf` number (Cpf string like type). The value to be formatted is a Cpf string like type with 1 to 11 characters because the function have the ability to mask it partially using the `mask` function.
 
 ```typescript
 function format(cpf: Cpf): Cpf
