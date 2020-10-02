@@ -10,7 +10,7 @@ The mask **is not** necessary to validate the number.
 
 ## Fiscal Regions
 
-The eight first CPF numbers are random values, the ninth number is a value between 0 and 9 that represents the fiscal region where the number was requested. There are ten (**10**) fiscal regions. Each fiscal region is made of one or more brazilian federation states:
+The eight first CPF numbers are random values, the ninth number is a value between 0 and 9 that represents the fiscal region where the number was requested. There are ten (**10**) fiscal regions. Each fiscal region is composed of one or more states of the Brazilian federation:
 
 - **0:** RS
 - **1:** DF, GO, MT, MS, TO
@@ -38,7 +38,7 @@ Or:
 import { CPF } from 'validocs';
 ```
 
-You also may import it using the `require` syntax:
+You may also import it using the `require` syntax:
 
 ```typescript
 const CPF = require('validocs/cpf');
@@ -49,13 +49,33 @@ Or:
 const { CPF } = require('validocs');
 ```
 ___
+### Declaring Cpf variables
+
+In order to declare our **Cpf** variables and constants properly, we have to _import_ the `Cpf` type and use it this way:
+
+```typescript
+import CPF from 'validocs/cpf';
+
+let cpf: CPF.Cpf;
+
+```
+
+Or:
+
+```typescript
+import { Cpf } from 'validocs/cpf';
+
+let cpf: Cpf;
+
+```
+___
 ### Constants
 
 There are some **CPF** related defined constants:
 
 #### CPF_FISCAL_REGION_DATA
 
-It is a zero based and bi-dimensional array that stores all fiscal regions (0 to 9).
+It is an bi-dimensional array that stores all fiscal regions.
 
 ```typescript
 CPF.CPF_FISCAL_REGION_DATA
@@ -92,3 +112,30 @@ The _formated_ **CPF** length.
 ```typescript
 CPF.CPF_FORMATED_LENGTH
 ```
+___
+### Functions
+
+There are some functions that helps us on the **CPF** validation and creation:
+
+#### Format
+
+Returns an well-formed `Cpf` number (Cpf string like type). The value to be formatted is a Cpf string like type with 1 to 11 characters because the function have the ability to format it partially.
+
+```typescript
+function format(cpf: Cpf): Cpf
+```
+
+| Param | Type | Description | Example |
+| ----- | ----- | ----- | ----- |
+| cpf | Cpf | The value to be formated | '11111111111' |
+
+**Example:**
+
+```typescript
+import { CPF } from 'validocs/cpf';
+
+console.log(CPF.format('11111111111'));
+
+// 111.111.111-11
+```
+
