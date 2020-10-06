@@ -246,3 +246,46 @@ console.log(CPF.mask('123.456.789-01'));
 // false
 ```
 ___
+#### Test
+
+Tests if the given value is a valid `Cpf` number.
+
+```typescript
+test(cpf: Cpf, { strict = false }: Options = {}): boolean
+```
+
+| Param | Type | Required | Description | Example |
+| ----- | ----- | ----- | ----- | ----- |
+| cpf | Cpf | yes | The value to be checked | '111.111.111-11' |
+| options | Options | no | An object with options to be used on test | { strict: true } |
+| options.strict | boolean | no | If true check if the `Cpf` number is well-formed | { strict: true } |
+
+**Example:**
+
+```typescript
+import { CPF } from 'validocs/cpf';
+
+console.log(CPF.test('053.134.390-14'));
+// true
+// valid
+
+console.log(CPF.test('05313439014'));
+// true
+// valid
+
+console.log(CPF.test('053.134.390-14', { strict: true }));
+// true
+// valid and well-formed
+
+console.log(CPF.test('05313439014', { strict: true }));
+// false
+// valid but not well-formed
+
+console.log(CPF.test('222.222.222-22'));
+// false
+// invalid and well-formed
+
+console.log(CPF.test('22222222222', { strict: true }));
+// false
+// invalid and not well-formed
+```
