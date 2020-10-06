@@ -258,7 +258,7 @@ test(cpf: Cpf, { strict = false }: Options = {}): boolean
 | ----- | ----- | ----- | ----- | ----- |
 | cpf | Cpf | yes | The value to be checked | '111.111.111-11' |
 | options | Options | no | An object with options to be used on test | { strict: true } |
-| options.strict | boolean | no | If true check if the `Cpf` number is well-formed | { strict: true } |
+| options.strict | boolean | no | If true check if the `Cpf` number is well-formed. Default: false. | { strict: true } |
 
 **Example:**
 
