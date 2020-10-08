@@ -75,7 +75,7 @@ There are some **CPF** related defined constants that could be used to help with
 
 #### CPF_FISCAL_REGION_DATA
 
-It is an bi-dimensional array that stores all fiscal regions.
+It is a bi-dimensional array that stores all fiscal regions.
 
 ```typescript
 CPF.CPF_FISCAL_REGION_DATA
@@ -91,7 +91,7 @@ CPF.CPF_UNMASKED_FISCAL_REGION_DIGIT_INDEX
 
 #### CPF_FORMATED_FISCAL_REGION_DIGIT_INDEX
 
-The fiscal region digit index **position** on an _formated_ **CPF**.
+The fiscal region digit index **position** on a _formated_ **CPF**.
 
 ```typescript
 CPF.CPF_FORMATED_FISCAL_REGION_DIGIT_INDEX
@@ -144,7 +144,7 @@ ___
 
 #### Format
 
-Returns an well-formed `Cpf` number (Cpf string like type). The value to be formatted is a Cpf string like type with 1 to 11 characters because the function have the ability to mask it partially using the `mask` function.
+Returns a well-formed `Cpf` number (Cpf string like type). The value to be formatted is a `Cpf` string like type with 1 to 11 characters because the function have the ability to mask it partially using the `mask` function.
 
 ```typescript
 format(cpf: Cpf): Cpf
@@ -165,7 +165,7 @@ console.log(CPF.format('11111111111'));
 ___
 #### Mask
 
-Formats a given `Cpf` number (even partially). Use it in cases if need to gradually mask a incomplete number (e.g.: while user input). This function use to be slower than the `format` function.
+Formats a given `Cpf` number (even partially). Use it in cases if need to gradually mask an incomplete number (e.g.: while user input). This function use to be slower than the `format` function.
 
 ```typescript
 mask(cpf: Cpf): Cpf
