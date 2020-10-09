@@ -290,7 +290,7 @@ console.log(CPF.test('22222222222', { strict: true }));
 // invalid and not well-formed
 ```
 ___
-#### Test
+#### Region
 
 Returns the fiscal region of a given `Cpf` number or undefined if not valid (strict mode).
 
