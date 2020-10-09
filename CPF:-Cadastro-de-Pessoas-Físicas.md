@@ -289,3 +289,30 @@ console.log(CPF.test('22222222222', { strict: true }));
 // false
 // invalid and not well-formed
 ```
+___
+#### Test
+
+Returns the fiscal region of a given `Cpf` number or undefined if not valid (strict mode).
+
+```typescript
+region(cpf: Cpf, { strict = false }: Options = {}): string | undefined
+```
+
+| Param | Type | Required | Description | Example |
+| ----- | ----- | ----- | ----- | ----- |
+| cpf | Cpf | yes | The value to be checked | '111.111.111-11' |
+| options | Options | no | An object with options to be used on test | { strict: true } |
+| options.strict | boolean | no | If true check if the `Cpf` number is valid. Default: false. | { strict: true } |
+
+**Example:**
+
+```typescript
+import { CPF } from 'validocs/cpf';
+
+console.log(CPF.region('111.111.111-11'));
+// DF, GO, MT, MS, TO
+
+console.log(CPF.region('111.111.111-11', { strict: true }));
+// undefined
+// CPF number is not valid
+```
