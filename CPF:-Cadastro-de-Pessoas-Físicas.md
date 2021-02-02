@@ -316,3 +316,56 @@ console.log(CPF.region('111.111.111-11', { strict: true }));
 // undefined
 // CPF number is not valid
 ```
+___
+#### Make
+
+Returns a random and valid `Cpf` value.
+
+```typescript
+make({ strict = true, fiscalRegion }: ExtendedOptions = {}): Cpf
+```
+
+| Param | Type | Required | Description | Example |
+| ----- | ----- | ----- | ----- | ----- |
+| options | Options | no | An object with options to be used on test | { strict: true } |
+| options.strict | boolean | no | If true, formats the `Cpf` number. Default: true. | { strict: false } |
+| options.fiscalRegion | CPF.FiscalRegion | no | Uses the given value to create the random Cpf number. | { fiscalRegion: CPF.FiscalRegion.FR0 } |
+
+**Example:**
+
+```typescript
+import { CPF } from 'validocs/cpf';
+
+console.log(CPF.make({fiscalRegion: CPF.FiscalRegion.FR0}));
+// 855.911.930-21
+
+console.log(CPF.make({strict: false, fiscalRegion: CPF.FiscalRegion.FR0}));
+// 85591193021
+
+```
+___
+#### Digit
+
+Returns the calculated digit value of a given `Cpf` base. The `Cpf` base could be a 9 (_random_) or 10 (_valid_) length (masked or not) string.
+
+```typescript
+digit(base: string): number
+```
+
+| Param | Type | Required | Description | Example |
+| ----- | ----- | ----- | ----- | ----- |
+| options | Options | no | An object with options to be used on test | { strict: true } |
+| base | string | yes | A 9 or 10 length number. | '855.911.930' |
+
+**Example:**
+
+```typescript
+import { CPF } from 'validocs/cpf';
+
+console.log(CPF.digit('855.911.930'));
+// 2
+
+console.log(CPF.digit('855.911.930-2'));
+// 1
+
+```
