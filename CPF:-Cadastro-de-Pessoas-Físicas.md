@@ -346,7 +346,7 @@ console.log(CPF.make({strict: false, fiscalRegion: CPF.FiscalRegion.FR0}));
 ___
 #### Digit
 
-Returns the calculated digit value of a given `Cpf` base. The `Cpf` base could be a 9 (_random_) or 10 (_valid_) length (masked or not) string.
+Returns the calculated digit value of a given `Cpf` base. The `Cpf` base could be a 9 (_random_) or 10 (_valid_) length, masked or not, string.
 
 ```typescript
 digit(base: string): number
