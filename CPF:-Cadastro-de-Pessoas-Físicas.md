@@ -115,7 +115,7 @@ CPF.CPF_FORMATED_LENGTH
 
 #### FiscalRegion
 
-Is an enumerated list that stores all CPF Fiscal Regions from 0 to 9 (`FR0 ... FR9`).
+Is an enumerated list that stores all `Cpf` Fiscal Regions from 0 to 9 (`FR0 ... FR9`).
 
 ```
 CPF.FiscalRegion.FR0
