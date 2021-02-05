@@ -73,44 +73,28 @@ ___
 
 There are some **CPF** related defined constants that could be used to help with validations, tests, conditions and whatever is needed:
 
-#### CPF_FISCAL_REGION_DATA
+#### FISCAL_REGION_DATA
 
 It is a bi-dimensional array that stores all fiscal regions.
 
 ```typescript
-CPF.CPF_FISCAL_REGION_DATA
+CPF.FISCAL_REGION_DATA
 ```
 
-#### CPF_UNMASKED_FISCAL_REGION_DIGIT_INDEX
-
-The fiscal region digit index **position** on an _unmasked_ **CPF**.
-
-```typescript
-CPF.CPF_UNMASKED_FISCAL_REGION_DIGIT_INDEX
-```
-
-#### CPF_FORMATED_FISCAL_REGION_DIGIT_INDEX
-
-The fiscal region digit index **position** on a _formated_ **CPF**.
-
-```typescript
-CPF.CPF_FORMATED_FISCAL_REGION_DIGIT_INDEX
-```
-
-#### CPF_UNMASKED_LENGTH
+#### UNMASKED_LENGTH
 
 The _unmasked_ **CPF** length.
 
 ```typescript
-CPF.CPF_UNMASKED_LENGTH
+CPF.UNMASKED_LENGTH
 ```
 
-#### CPF_FORMATED_LENGTH
+#### FORMATED_LENGTH
 
 The _formated_ **CPF** length.
 
 ```typescript
-CPF.CPF_FORMATED_LENGTH
+CPF.FORMATED_LENGTH
 ```
 
 #### FiscalRegion
@@ -133,10 +117,10 @@ CPF.FiscalRegion.FR9
 // Fiscal Region 9
 ```
 
-It can be used together the `CPF_FISCAL_REGION_DATA` constant:
+It can be used together the `FISCAL_REGION_DATA` constant:
 
 ```typescript
-console.log(CPF.CPF_FISCAL_REGION_DATA[CPF.FiscalRegion.FR8]);
+console.log(CPF.FISCAL_REGION_DATA[CPF.FiscalRegion.FR8]);
 // ['SP']
 ```
 ___
