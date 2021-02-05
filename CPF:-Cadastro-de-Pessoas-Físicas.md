@@ -81,6 +81,22 @@ It is a bi-dimensional array that stores all fiscal regions.
 CPF.FISCAL_REGION_DATA
 ```
 
+#### UNMASKED_FISCAL_REGION_DIGIT_INDEX
+
+It is the index of position of the fiscal region digit on _unmasked_ CPFs.
+
+```typescript
+CPF.UNMASKED_FISCAL_REGION_DIGIT_INDEX
+```
+
+#### FORMATED_FISCAL_REGION_DIGIT_INDEX
+
+It is the index of position of the fiscal region digit on _formated_ CPFs.
+
+```typescript
+CPF.FORMATED_FISCAL_REGION_DIGIT_INDEX
+```
+
 #### UNMASKED_LENGTH
 
 The _unmasked_ **CPF** length.
