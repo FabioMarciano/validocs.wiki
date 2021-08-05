@@ -215,7 +215,7 @@ import { CPF } from 'validocs/cpf';
 console.log(CPF.unmask('111.111.111-11'));
 // 11111111111
 
-console.log(CPF.mask('111.111.1-'));
+console.log(CPF.unmask('111.111.1-'));
 // 1111111
 ```
 ___
