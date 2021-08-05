@@ -242,7 +242,7 @@ console.log(CPF.sequence('111.111.111-11'));
 console.log(CPF.sequence('222.222.222-22'));
 // true
 
-console.log(CPF.mask('123.456.789-01'));
+console.log(CPF.sequence('123.456.789-01'));
 // false
 ```
 ___
