@@ -10,7 +10,7 @@ The mask **is not** necessary to validate the number.
 
 ### Fiscal Regions
 
-The eight first CPF numbers are random values, the ninth number is a value between 0 and 9 that represents the fiscal region where the number was requested. There are ten (**10**) fiscal regions. Each fiscal region is composed of one or more states of the Brazilian federation:
+The eight first CPF numbers are random values, the ninth number is a value between 0 and 9 that represents the fiscal region where the number was requested. There are ten (**10**) fiscal regions. Each fiscal region is composed of one or more states of the brazilian federation:
 
 - **0:** RS
 - **1:** DF, GO, MT, MS, TO
